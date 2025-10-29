@@ -1,4 +1,5 @@
 Annapurna Store Sales Analysis Dashboard (Excel Project)
+
 📊 Project Objective
 
 Annapurna Store wanted to analyze its 2024 annual sales performance to understand customer behavior and improve sales strategy for 2025.
